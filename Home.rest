@@ -16,7 +16,8 @@ Written by `D. Mercier <d.mercier@mpie.de>`_ [1] and `C. Zambaldi <c.zambaldi@mp
 
 Parts of this work were supported under the `Material World Netowrk <http://www.nsf.gov/funding/pgm_summ.jsp?pims_id=12820>`_ program (DFG ZA 523/3-1 and NSF-DMR-1108211). We also acknowledge useful discussions with Y. Su, P. Eisenlohr and M. Crimp from the `Michigan State University <http://www.msu.edu/>`_,
 
-Reference : 
+Reference
+=========
 `"A Matlab toolbox to analyze slip transfer through grain boundaries"
 D. Mercier, C. Zambaldi, T. R. Bieler, 17th International Conference on Textures of Materials (ICOTOM17), At Dresden, Germany (2014). <http://dx.doi.org/10.13140/2.1.3978.1766>`_
 
