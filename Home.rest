@@ -10,7 +10,7 @@ See the full documentation at http://stabix.readthedocs.org.
 How to cite STABiX in your papers ?
 -----------------------------------
 
-.. image:: https://zenodo.org/badge/5888/stabix/stabix.svg   :target: http://dx.doi.org/10.5281/zenodo.14608
+<a href="http://dx.doi.org/10.5281/zenodo.14608"><img src="https://zenodo.org/badge/5888/stabix/stabix.svg"><a>
 
 Authors
 -------
