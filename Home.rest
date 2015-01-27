@@ -7,6 +7,11 @@ To get started with STABiX, clone the repository, then run Matlab, and cd into t
 Finally you can start the launcher by typing "demo" at the Matlab command prompt.
 See the full documentation at http://stabix.readthedocs.org.
 
+How to cite STABiX in your papers ?
+-----------------------------------
+
+https://zenodo.org/badge/5888/stabix/stabix.svg
+
 Authors
 -------
 Written by D. Mercier [1] and C. Zambaldi [1], based on previous work of T. R. Bieler [2] and C. Zambaldi [1].
