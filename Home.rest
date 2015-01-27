@@ -10,8 +10,7 @@ See the full documentation at http://stabix.readthedocs.org.
 How to cite STABiX in your papers ?
 -----------------------------------
 
-<a href="http://dx.doi.org/10.5281/zenodo.14608"><img src="https://zenodo.org/badge/5888/stabix/stabix.svg"><a>
-
+[![DOI](https://zenodo.org/badge/5888/stabix/stabix.svg)](http://dx.doi.org/10.5281/zenodo.14608)
 Authors
 -------
 Written by D. Mercier [1] and C. Zambaldi [1], based on previous work of T. R. Bieler [2] and C. Zambaldi [1].
