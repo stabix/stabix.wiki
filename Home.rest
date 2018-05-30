@@ -1,4 +1,4 @@
-A Matlab toolbox to analyze slip transfer through grain boundaries
+﻿A Matlab toolbox to analyze slip transfer through grain boundaries
 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 To get started with STABiX, clone the repository, then run Matlab, and cd into the folder containing this README file. Then add the package path to the Matlab search path by typing "path_management".
@@ -9,11 +9,13 @@ See the full documentation at http://stabix.readthedocs.org.
 Authors
 ========
 
-Written by D. Mercier [1] and C. Zambaldi [1], based on previous work of T. R. Bieler [2] and C. Zambaldi [1].
+Written by D. Mercier [1,2] and C. Zambaldi [1], based on previous work of T. R. Bieler [3] and C. Zambaldi [1].
 
 [1] `Max-Planck-Institut für Eisenforschung, 40237 Düsseldorf, Germany <http://www.mpie.de/>`_
 
-[2] `Chemical Engineering and Materials Science, Michigan State University, East Lansing 48824 MI, USA <http://www.msu.edu/>`_
+[2] `CRM Group, 4000 Liège, Belgium <http://www.crmgroup.be/>`_
+
+[3] `Chemical Engineering and Materials Science, Michigan State University, East Lansing 48824 MI, USA <http://www.msu.edu/>`_
 
 How to cite STABiX in your papers ?
 ====================================
@@ -34,6 +36,15 @@ http://dx.doi.org/10.1088/1757-899X/82/1/012090
 D. Mercier, C. Zambaldi, P. Eisenlohr, Y. Su, M. A. Crimp, T. R. Bieler,
 Poster presented at "Indentation 2014" Conference in Strasbourg (France) (December 2014).
 http://dx.doi.org/10.13140/RG.2.1.3044.8486
+
+`"Grain Boundaries and Plasticity." <http://dx.doi.org/10.13140/RG.2.2.27427.66084>`_
+D. Mercier, C. Zambaldi, P. Eisenlohr, M. A. Crimp, T. R. Bieler, R. Sánchez Martín.
+Invited talk at "MTEX Workshop 2016" Conference in Chemnitz (Germany) (February 2016).
+http://dx.doi.org/10.13140/RG.2.2.27427.66084
+
+`"Quantifying deformation processes near grain boundaries in α titanium using nanoindentation and crystal plasticity modeling." <http://dx.doi.org/10.1016/j.ijplas.2016.08.007>`_
+Y. Su, C. Zambaldi, D. Mercier, P. Eisenlohr, T.R. Bieler, M.A. Crimp, International Journal of Plasticity, (2016).
+http://dx.doi.org/10.1016/j.ijplas.2016.08.007
 
 Contributors
 =============
